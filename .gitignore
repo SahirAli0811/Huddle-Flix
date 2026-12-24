@@ -1,0 +1,7 @@
+# Secrets: never commit these
+.env
+slack-profile/
+
+.venv/
+__pycache__/
+.wakatime
