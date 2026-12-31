@@ -20,3 +20,5 @@
 
 # how to use 
 ## in huddle thread write @Huddle Flix [bot] play {movie name} to play movie
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/8adeffac-d22f-43e6-ac7b-b9dde801d7b4" />
+
